@@ -1,0 +1,37 @@
+<resources>
+    <string name="app_name">Juego de Colores</string>
+
+    <!-- Welcome Fragment -->
+    <string name="wel_title">Juego de Colores</string>
+    <string name="wel_message">¡Bienvenido al desafío de colores!</string>
+    <string name="start_game">Iniciar Juego</string>
+    <string name="show_rules">Ver Reglas</string>
+    <string name="rules_title">Reglas del Juego</string>
+    <string name="rules_message">• Tienes 30 segundos para acertar colores\n• Nivel 1: Elige el color que ves\n• Nivel 2: Elige el color del texto (ignora la palabra)\n• Cada acierto suma 1 punto\n• La dificultad aumenta cada 10 puntos</string>
+    <string name="ok_button">OK</string>
+
+    <!-- Game Fragment -->
+    <string name="score">Puntaje: %d</string>
+    <string name="time">Tiempo: %ds</string>
+    <string name="level">Nivel: %d</string>
+
+    <!-- Result Fragment -->
+    <string name="current_score">Puntaje Actual: %d</string>
+    <string name="high_score">Mejor Puntaje: %d</string>
+    <string name="play_again">Volver a Jugar</string>
+    <string name="score_history">Historial</string>
+
+    <!-- Color Names -->
+    <string name="red">ROJO</string>
+    <string name="green">VERDE</string>
+    <string name="blue">AZUL</string>
+    <string name="yellow">AMARILLO</string>
+    <string name="purple">MORADO</string>
+    <string name="orange">NARANJA</string>
+    <string name="pink">ROSA</string>
+    <string name="cyan">CIAN</string>
+    <string name="game">Partida %d</string>
+    <string name="points">%d puntos</string>
+    <string name="color">COLOR</string>
+    <string name="returnMenu">Volver al Menu</string>
+</resources>

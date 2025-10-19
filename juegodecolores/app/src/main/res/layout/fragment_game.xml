@@ -1,0 +1,201 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/background"
+    android:padding="24dp">
+
+    <!-- Nivel y puntuación -->
+    <TextView
+        android:id="@+id/levelTextView"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="@string/level"
+        android:textColor="@color/text_primary"
+        android:textSize="18sp"
+        android:textStyle="bold"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+
+    <TextView
+        android:id="@+id/scoreTextView"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="@string/score"
+        android:textColor="@color/text_primary"
+        android:textSize="18sp"
+        android:textStyle="bold"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+
+    <TextView
+        android:id="@+id/timerTextView"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="@string/time"
+        android:textColor="@color/text_primary"
+        android:textSize="18sp"
+        android:textStyle="bold"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+
+    <!-- Display del color -->
+    <View
+        android:id="@+id/colorDisplay"
+        android:layout_width="0dp"
+        android:layout_height="200dp"
+        android:background="@color/card_background"
+        android:elevation="6dp"
+        android:layout_marginTop="32dp"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/levelTextView"
+        android:layout_marginBottom="16dp" />
+
+    <!-- Texto del color -->
+    <TextView
+        android:id="@+id/colorText"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="@string/color"
+        android:textColor="@color/black"
+        android:textSize="26sp"
+        android:textStyle="bold"
+        android:elevation="8dp"
+        app:layout_constraintBottom_toBottomOf="@id/colorDisplay"
+        app:layout_constraintEnd_toEndOf="@id/colorDisplay"
+        app:layout_constraintStart_toStartOf="@id/colorDisplay"
+        app:layout_constraintTop_toTopOf="@id/colorDisplay" />
+    <!-- Botones de colores -->
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:id="@+id/buttonsContainer"
+        android:layout_width="0dp"
+        android:layout_height="0dp"
+        android:layout_marginTop="32dp"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/colorDisplay">
+
+        <!-- Fila 1 -->
+        <Button
+            android:id="@+id/redButton"
+            android:layout_width="0dp"
+            android:layout_height="60dp"
+            android:backgroundTint="@color/red"
+            android:text="@string/red"
+            android:textColor="@color/white"
+            android:layout_margin="6dp"
+            app:layout_constraintEnd_toStartOf="@id/greenButton"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toTopOf="parent"
+            app:layout_constraintHorizontal_weight="1"
+            android:elevation="4dp"/>
+
+        <Button
+            android:id="@+id/greenButton"
+            android:layout_width="0dp"
+            android:layout_height="60dp"
+            android:backgroundTint="@color/green"
+            android:text="@string/green"
+            android:textColor="@color/black"
+            android:layout_margin="6dp"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toEndOf="@id/redButton"
+            app:layout_constraintTop_toTopOf="parent"
+            app:layout_constraintHorizontal_weight="1"
+            android:elevation="4dp" />
+
+        <!-- Fila 2 -->
+        <Button
+            android:id="@+id/blueButton"
+            android:layout_width="0dp"
+            android:layout_height="60dp"
+            android:backgroundTint="@color/blue"
+            android:text="@string/blue"
+            android:textColor="@color/white"
+            android:layout_margin="6dp"
+            app:layout_constraintEnd_toStartOf="@id/yellowButton"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@id/redButton"
+            app:layout_constraintHorizontal_weight="1"
+            android:elevation="4dp" />
+
+        <Button
+            android:id="@+id/yellowButton"
+            android:layout_width="0dp"
+            android:layout_height="60dp"
+            android:backgroundTint="@color/yellow"
+            android:text="@string/yellow"
+            android:textColor="@color/black"
+            android:layout_margin="6dp"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toEndOf="@id/blueButton"
+            app:layout_constraintTop_toBottomOf="@id/greenButton"
+            app:layout_constraintHorizontal_weight="1"
+            android:elevation="4dp"/>
+
+        <!-- Fila 3 -->
+        <Button
+            android:id="@+id/purpleButton"
+            android:layout_width="0dp"
+            android:layout_height="60dp"
+            android:backgroundTint="@color/purple"
+            android:text="@string/purple"
+            android:textColor="@color/white"
+            android:layout_margin="6dp"
+            app:layout_constraintEnd_toStartOf="@id/orangeButton"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@id/blueButton"
+            app:layout_constraintHorizontal_weight="1"
+            android:elevation="4dp" />
+
+        <Button
+            android:id="@+id/orangeButton"
+            android:layout_width="0dp"
+            android:layout_height="60dp"
+            android:backgroundTint="@color/orange"
+            android:text="@string/orange"
+            android:textColor="@color/white"
+            android:layout_margin="6dp"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toEndOf="@id/purpleButton"
+            app:layout_constraintTop_toBottomOf="@id/yellowButton"
+            app:layout_constraintHorizontal_weight="1"
+            android:elevation="4dp" />
+
+        <!-- Fila 4 -->
+        <Button
+            android:id="@+id/pinkButton"
+            android:layout_width="0dp"
+            android:layout_height="60dp"
+            android:backgroundTint="@color/pink"
+            android:text="@string/pink"
+            android:textColor="@color/black"
+            android:layout_margin="6dp"
+            app:layout_constraintEnd_toStartOf="@id/cyanButton"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@id/purpleButton"
+            app:layout_constraintHorizontal_weight="1"
+            android:elevation="4dp" />
+
+        <Button
+            android:id="@+id/cyanButton"
+            android:layout_width="0dp"
+            android:layout_height="60dp"
+            android:backgroundTint="@color/cyan"
+            android:text="@string/cyan"
+            android:textColor="@color/black"
+            android:layout_margin="6dp"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toEndOf="@id/pinkButton"
+            app:layout_constraintTop_toBottomOf="@id/orangeButton"
+            app:layout_constraintHorizontal_weight="1"
+            android:elevation="4dp" />
+
+    </androidx.constraintlayout.widget.ConstraintLayout>
+
+</androidx.constraintlayout.widget.ConstraintLayout>
