@@ -69,7 +69,5 @@ El archivo `build.gradle` incluye todas las dependencias necesarias:
 - RecyclerView
 - Material Design Components
 
-##  Autor
 
-Desarrollado para mejorar de forma divertida.
 
